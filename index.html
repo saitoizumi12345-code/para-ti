@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti</title>
+<style>
+  body{margin:0;font-family:Arial,sans-serif;background:#0b1026;color:white;text-align:center;overflow-x:hidden}
+  section{padding:60px 20px;min-height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+  .carta{background:#fff;color:#333;max-width:500px;padding:30px;border-radius:15px}
+  .planeta{width:180px;height:180px;border-radius:50%;background:radial-gradient(circle at 30% 30%, #4da3ff, #0b3d91 60%, #020617);box-shadow:0 0 60px #4da3ff;animation:flotar 3s ease-in-out infinite}
+  @keyframes flotar{0%,100%{transform:translateY(0)}50%{transform:translateY(-15px)}}
+  .fotos{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:500px;width:100%}
+  .fotos img{width:100%;border-radius:12px}
+  video{width:100%;max-width:500px;border-radius:12px;margin-bottom:15px}
+  .cancion{background:#1a2247;padding:12px;border-radius:12px;margin:8px 0;width:100%;max-width:500px;text-align:left}
+  audio{width:100%;margin-top:5px}
+  .dibujo img{width:100%;max-width:500px;border-radius:15px}
+  button{background:#ff5d8f;color:white;border:0;padding:12px 20px;border-radius:20px;font-size:16px}
+</style>
+</head>
+<body>
+
+<!-- 1. CARTA -->
+<section>
+  <div class="carta">
+    <h1>💌 Tu título aquí</h1>
+    <p>[Escribe aquí tu carta]</p>
+    <button onclick="document.getElementById('planeta').scrollIntoView({behavior:'smooth'})">Sigue bajando ↓</button>
+  </div>
+</section>
+
+<!-- 2. PLANETA -->
+<section id="planeta">
+  <div class="planeta"></div>
+  <h2 style="max-width:500px;margin-top:30px">[Escribe aquí tu texto del planeta]</h2>
+  <p>↓ Sigue bajando</p>
+</section>
+
+<!-- 3. FOTOS -->
+<section>
+  <h2>📸 Nuestros momentos</h2>
+  <div class="fotos">
+    <img src="fotos/foto1.jpg">
+    <img src="fotos/foto2.jpg">
+    <img src="fotos/foto3.jpg">
+    <img src="fotos/foto4.jpg">
+  </div>
+</section>
+
+<!-- 4. VIDEOS -->
+<section>
+  <h2>🎮 Videos</h2>
+  <video src="videos/video1.mp4" controls></video>
+  <video src="videos/video2.mp4" controls></video>
+</section>
+
+<!-- 5. CANCIONES -->
+<section>
+  <h2>🎵 10 canciones</h2>
+  <div class="cancion">1. Canción 1 <audio src="musica/1.mp3" controls></audio></div>
+  <div class="cancion">2. Canción 2 <audio src="musica/2.mp3" controls></audio></div>
+  <div class="cancion">3. Canción 3 <audio src="musica/3.mp3" controls></audio></div>
+  <div class="cancion">4. Canción 4 <audio src="musica/4.mp3" controls></audio></div>
+  <div class="cancion">5. Canción 5 <audio src="musica/5.mp3" controls></audio></div>
+  <div class="cancion">6. Canción 6 <audio src="musica/6.mp3" controls></audio></div>
+  <div class="cancion">7. Canción 7 <audio src="musica/7.mp3" controls></audio></div>
+  <div class="cancion">8. Canción 8 <audio src="musica/8.mp3" controls></audio></div>
+  <div class="cancion">9. Canción 9 <audio src="musica/9.mp3" controls></audio></div>
+  <div class="cancion">10. Canción 10 <audio src="musica/10.mp3" controls></audio></div>
+</section>
+
+<!-- 6. DIBUJO FINAL -->
+<section class="dibujo">
+  <h2>🎨 Al final...</h2>
+  <img src="dibujo.jpg">
+  <p>[Tu texto final aquí]</p>
+</section>
+
+</body>
+</html>
